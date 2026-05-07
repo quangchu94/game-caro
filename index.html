@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cờ caro</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <a class="back-link" href="#" aria-label="Về trang chủ">&larr; Về trang chủ</a>
+
+      <header class="game-header">
+        <div>
+          <h1>Cờ caro</h1>
+          <p id="scoreText" class="score-text">Bạn đi O - Máy đi X</p>
+          <p id="statusText" class="status-text">Máy đang nghĩ...</p>
+        </div>
+        <button id="restartButton" class="restart-button" type="button">Chơi lại</button>
+      </header>
+
+      <section class="board-wrap" aria-label="Bàn cờ caro">
+        <div id="board" class="board" role="grid" aria-label="Bàn cờ 20 hàng 20 cột"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
